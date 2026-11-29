@@ -1,8 +1,8 @@
-# LobsterFreq
+# plume-lobster-settlement
 
-Shiny application to explore the relationship between **river plume area** in the
-Gulf of Maine and **American lobster settlement** (VAST settlement frequency),
-by basin-to-sea zone and year, 2002–2023.
+Shiny application (**LobsterFreq**) to explore the relationship between **river
+plume area** in the Gulf of Maine and **American lobster settlement**, by
+basin-to-sea zone and year, 2002–2023.
 
 **Live app:** https://ifbenavidesm.shinyapps.io/lobster-freq/
 
@@ -17,8 +17,13 @@ Plumes are delineated daily from FVCOM surface salinity (2002–2023) with an
 adaptation of the PLUMES algorithm (Tavora et al., 2023) that uses the **salinity
 deficit** relative to the local marine background instead of turbidity. Daily
 plume area is summed by basin-to-sea zone (HydroBASINS levels 5–8 extended to the
-sea), aggregated to one value per year, and paired with VAST settlement frequency
-in the same zone.
+sea), aggregated to one value per year, and paired with lobster settlement in
+the same zone.
+
+Settlement comes from the **American Lobster Settlement Index (ALSI)** survey,
+modelled into a continuous annual surface of 6,000 grid cells with **VAST**
+(Vector Autoregressive Spatio-Temporal; Thorson, 2019). The app reads that
+modelled layer, not the raw ALSI collector counts.
 
 The app ranks every combination of series version × basin level × basin × plume
 variable × lag × aggregation by Pearson *r* and by MIC, and links a sortable
@@ -35,7 +40,7 @@ Requires R (≥ 4.1) and the packages below.
 install.packages(c("shiny", "bslib", "shinycssloaders", "DT", "dplyr",
                    "readr", "plotly", "leaflet", "sf", "minerva"))
 
-shiny::runApp("path/to/lobster-freq")
+shiny::runApp("path/to/plume-lobster-settlement")
 ```
 
 `minerva` is optional. Without it the live MIC badges fall back to the values
@@ -44,7 +49,7 @@ stored in the ranking table.
 Straight from GitHub, without cloning:
 
 ```r
-shiny::runGitHub("lobster-freq", "FelipeBenavidesMz")
+shiny::runGitHub("plume-lobster-settlement", "FelipeBenavidesMz")
 ```
 
 The app resolves its own folder, so there is nothing to configure and no
@@ -59,7 +64,7 @@ not by running `app.R` line by line in the console.
 | `core_functions_freq.R` | Series construction, aggregation, normalization, metrics | — |
 | `grid_search_results.csv` | Full grid search output (MIC, *r*, n, confidence) | pipeline step 05 |
 | `grid_search_filtered.rds` | Filtered ranking table read by the app | pipeline step 06 |
-| `basin_records_master.csv` | VAST settlement frequency by zone and year | pipeline step 03 |
+| `basin_records_master.csv` | Settlement frequency by zone and year | pipeline step 03 |
 | `freq_cell_basin_assignment.csv` | Zone of each VAST cell at every level | pipeline step 03 |
 | `basin_plume_area.csv` | Daily plume area by zone and level | pipeline step 04 |
 | `plume_days.csv` | Days with model data, to tell "no plume" from "no data" | pipeline step 04 |
@@ -88,7 +93,7 @@ not by running `app.R` line by line in the console.
 
 - FVCOM hindcast, Northeast Coastal Ocean Forecast System (SMAST, UMass Dartmouth)
 - HydroBASINS North America (Lehner & Grill, 2013)
-- VAST settlement estimates (Thorson, 2019)
+- American Lobster Settlement Index (ALSI), modelled with VAST (Thorson, 2019)
 
 ## Citation
 
@@ -100,6 +105,9 @@ Zenodo DOI once the first release is archived.
 MIT. See `LICENSE`.
 
 ## Acknowledgements
+
+The VAST lobster settlement layer was provided by **Jeff J. Kipp** (Atlantic
+States Marine Fisheries Commission).
 
 Developed with the Gulf of Maine Research Institute (GMRI) and Northeastern
 University.

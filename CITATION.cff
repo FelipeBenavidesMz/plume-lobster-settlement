@@ -3,8 +3,10 @@ message: "If you use this software, please cite it as below."
 title: "LobsterFreq: a river plume and lobster settlement explorer for the Gulf of Maine"
 abstract: >-
   Shiny application to explore the relationship between river plume area derived
-  from FVCOM salinity fields and American lobster settlement frequency estimated
-  with VAST, by basin-to-sea zone and year, Gulf of Maine, 2002-2023.
+  from FVCOM salinity fields and American lobster settlement, by basin-to-sea
+  zone and year, Gulf of Maine, 2002-2023. Settlement comes from the American
+  Lobster Settlement Index survey, modelled into a continuous annual surface
+  with VAST.
 type: software
 authors:
   - family-names: "Benavides-Martínez"
@@ -24,7 +26,7 @@ authors:
 version: 1.0.0
 date-released: "2026-11-29"
 license: MIT
-repository-code: "https://github.com/FelipeBenavidesMz/lobster-freq"
+repository-code: "https://github.com/FelipeBenavidesMz/plume-lobster-settlement"
 url: "https://ifbenavidesm.shinyapps.io/lobster-freq/"
 keywords:
   - river plume
@@ -32,6 +34,7 @@ keywords:
   - American lobster
   - Homarus americanus
   - settlement
+  - ALSI
   - FVCOM
   - sea surface salinity
   - HydroBASINS

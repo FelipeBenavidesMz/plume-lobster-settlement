@@ -1,6 +1,6 @@
 {
   "title": "LobsterFreq: a river plume and lobster settlement explorer for the Gulf of Maine",
-  "description": "<p>Shiny application to explore the relationship between river plume area and American lobster settlement in the Gulf of Maine, by basin-to-sea zone and year, 2002-2023.</p><p>Plumes are delineated daily from FVCOM surface salinity with an adaptation of the PLUMES algorithm that uses the salinity deficit relative to the local marine background instead of turbidity. Daily plume area is summed by basin-to-sea zone (HydroBASINS levels 5 to 8 extended to the sea), aggregated to one value per year, and paired with VAST settlement frequency in the same zone. The application ranks every combination of series version, basin level, basin, plume variable, lag and aggregation by Pearson r and by the maximal information coefficient, and links a sortable table, a basin map and a scatter plot of the real data.</p><p>The plume series joins two ocean model products, GOM3 coarse mesh up to 2016 and NECOFS fine mesh from 2017, whose absolute plume areas are not comparable. The default series version standardizes each year within its own model. With at most 22 paired years per combination the results are exploratory and should be read as screening, not as evidence of association.</p>",
+  "description": "<p>Shiny application to explore the relationship between river plume area and American lobster settlement in the Gulf of Maine, by basin-to-sea zone and year, 2002-2023.</p><p>Plumes are delineated daily from FVCOM surface salinity with an adaptation of the PLUMES algorithm that uses the salinity deficit relative to the local marine background instead of turbidity. Daily plume area is summed by basin-to-sea zone (HydroBASINS levels 5 to 8 extended to the sea), aggregated to one value per year, and paired with lobster settlement in the same zone. Settlement comes from the American Lobster Settlement Index (ALSI) survey, modelled into a continuous annual surface of 6000 grid cells with VAST (Vector Autoregressive Spatio-Temporal). The application ranks every combination of series version, basin level, basin, plume variable, lag and aggregation by Pearson r and by the maximal information coefficient, and links a sortable table, a basin map and a scatter plot of the real data.</p><p>The plume series joins two ocean model products, GOM3 coarse mesh up to 2016 and NECOFS fine mesh from 2017, whose absolute plume areas are not comparable. The default series version standardizes each year within its own model. With at most 22 paired years per combination the results are exploratory and should be read as screening, not as evidence of association.</p><p>The VAST lobster settlement layer was provided by Jeff J. Kipp (Atlantic States Marine Fisheries Commission).</p>",
   "upload_type": "software",
   "language": "eng",
   "access_right": "open",
@@ -28,6 +28,7 @@
     "American lobster",
     "Homarus americanus",
     "settlement",
+    "ALSI",
     "FVCOM",
     "sea surface salinity",
     "HydroBASINS",
