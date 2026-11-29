@@ -612,8 +612,14 @@ ui <- page_sidebar(
                                         checkboxInput("normalize_axes", "Normalize axes to [0-1] (r/MIC unchanged; easier to compare)", value = FALSE)),
                                     withSpinner(plotlyOutput("scatter_combo", height = SCAT_H)))))),
   tags$footer(class = "inst-copy",
-              HTML(paste0("Developed with the Gulf of Maine Research Institute (GMRI) and Northeastern University<br>&copy; ", format(Sys.Date(), "%Y"),
-                          " LobsterFreq &mdash; Plume &times; Lobster Settlement Explorer &mdash; All rights reserved.")))
+              HTML(paste0(
+                "Developed with the Gulf of Maine Research Institute (GMRI) and Northeastern University<br>",
+                "&copy; ", format(Sys.Date(), "%Y"),
+                " LobsterFreq &mdash; released under the MIT License<br>",
+                "Cite as: Benavides-Martínez, Mills &amp; Portilla-Cabrera (2026). ",
+                "<a href='https://doi.org/10.5281/zenodo.24661710' target='_blank' rel='noopener'>doi.org/10.5281/zenodo.24661710</a>",
+                " &middot; ",
+                "<a href='https://github.com/FelipeBenavidesMz/plume-lobster-settlement' target='_blank' rel='noopener'>source code</a>")))
 )
 
 # ── SERVER ─────────────────────────────────────────────────
