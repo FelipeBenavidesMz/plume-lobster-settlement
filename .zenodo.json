@@ -1,0 +1,46 @@
+{
+  "title": "LobsterFreq: a river plume and lobster settlement explorer for the Gulf of Maine",
+  "description": "<p>Shiny application to explore the relationship between river plume area and American lobster settlement in the Gulf of Maine, by basin-to-sea zone and year, 2002-2023.</p><p>Plumes are delineated daily from FVCOM surface salinity with an adaptation of the PLUMES algorithm that uses the salinity deficit relative to the local marine background instead of turbidity. Daily plume area is summed by basin-to-sea zone (HydroBASINS levels 5 to 8 extended to the sea), aggregated to one value per year, and paired with VAST settlement frequency in the same zone. The application ranks every combination of series version, basin level, basin, plume variable, lag and aggregation by Pearson r and by the maximal information coefficient, and links a sortable table, a basin map and a scatter plot of the real data.</p><p>The plume series joins two ocean model products, GOM3 coarse mesh up to 2016 and NECOFS fine mesh from 2017, whose absolute plume areas are not comparable. The default series version standardizes each year within its own model. With at most 22 paired years per combination the results are exploratory and should be read as screening, not as evidence of association.</p>",
+  "upload_type": "software",
+  "language": "eng",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Benavides-Martínez, Iván Felipe",
+      "orcid": "0000-0002-1139-3909",
+      "affiliation": "Universidad del Desarrollo, Santiago, Chile"
+    },
+    {
+      "name": "Mills, Kathy",
+      "orcid": "0000-0001-6078-7747",
+      "affiliation": "Gulf of Maine Research Institute, Portland, Maine, USA"
+    },
+    {
+      "name": "Portilla-Cabrera, Cristiam Victoriano",
+      "orcid": "0000-0003-4346-3972",
+      "affiliation": "Universidad Nacional de Colombia, Sede Medellín, Colombia"
+    }
+  ],
+  "keywords": [
+    "river plume",
+    "Gulf of Maine",
+    "American lobster",
+    "Homarus americanus",
+    "settlement",
+    "FVCOM",
+    "sea surface salinity",
+    "HydroBASINS",
+    "VAST",
+    "Shiny",
+    "R"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ifbenavidesm.shinyapps.io/lobster-freq/",
+      "relation": "isIdenticalTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}

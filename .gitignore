@@ -1,0 +1,21 @@
+# credentials: the deploy script carries the shinyapps token and secret
+deploy.R
+07_deploy_*.R
+.Renviron
+
+# written by the app at start-up
+grid_check_stamp.rds
+
+# rsconnect deployment record (account metadata; keep it on disk, do not delete)
+rsconnect/
+
+# R and RStudio
+.RData
+.Rhistory
+.Rapp.history
+.Rproj.user/
+
+# macOS and editors
+.DS_Store
+._*
+.vscode/
