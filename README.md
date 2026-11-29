@@ -1,5 +1,7 @@
 # plume-lobster-settlement
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24661710.svg)](https://doi.org/10.5281/zenodo.24661710)
+
 Shiny application (**LobsterFreq**) to explore the relationship between **river
 plume area** in the Gulf of Maine and **American lobster settlement**, by
 basin-to-sea zone and year, 2002–2023.
@@ -97,8 +99,18 @@ not by running `app.R` line by line in the console.
 
 ## Citation
 
-If you use this software, cite the archived version. See `CITATION.cff`, or the
-Zenodo DOI once the first release is archived.
+If you use this software, please cite the archived version:
+
+> Benavides-Martínez, I. F., Mills, K., & Portilla-Cabrera, C. V. (2026).
+> *LobsterFreq: a river plume and lobster settlement explorer for the Gulf of
+> Maine* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24661710
+
+The DOI above is the **concept DOI**: it always resolves to the latest version.
+To cite a specific release, use its own version DOI, listed on the Zenodo
+record. Version 1.0.0 is `10.5281/zenodo.24661711`.
+
+`CITATION.cff` carries the same information in machine-readable form; GitHub
+reads it for the *Cite this repository* button.
 
 ## License
 
